@@ -1,0 +1,16 @@
+# Dependencies
+**/node_modules
+
+# Build artifacts
+**/out
+**/.next
+**/.vercel
+
+# Logs & temporary files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tsbuildinfo
+
+# Environment variables
+**/.env*.local
